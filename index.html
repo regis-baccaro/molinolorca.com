@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Page d'attente publiée sur molinolorca.com tant que le vrai site n'est pas ouvert.
+       Toutes les langues sont dans la page (Google les voit) ; le script n'en affiche qu'une. -->
+  <title>Molino Lorca · Moulin de 1623 près de Montefrío, Andalousie</title>
+  <meta name="description" content="Molino Lorca, un authentique moulin de 1623 près de Montefrío (Grenade, Andalousie) : séjours à deux ou entre amis, retraites en petit groupe et vin vivant. Notre site ouvre bientôt.">
+  <link rel="canonical" href="https://molinolorca.com/">
+  <meta name="theme-color" content="#414c27">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Molino Lorca">
+  <meta property="og:url" content="https://molinolorca.com/">
+  <meta property="og:title" content="Molino Lorca · Montefrío, Andalousie">
+  <meta property="og:description" content="Un authentique moulin de 1623 au cœur de l'Andalousie. Notre site ouvre bientôt.">
+  <meta property="og:image" content="https://molinolorca.com/molino-lorca.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="La façade du Molino Lorca sous les branches d'un noyer">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_PT">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="moulin-960.webp" imagesrcset="moulin-480.webp 480w, moulin-960.webp 960w, moulin-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "@id": "https://molinolorca.com/#molino",
+    "name": "Molino Lorca",
+    "url": "https://molinolorca.com/",
+    "email": "regis@baccaro.com",
+    "image": "https://molinolorca.com/molino-lorca.jpg",
+    "description": "Un authentique moulin de 1623 près de Montefrío, en Andalousie : séjours à deux ou entre amis, retraites en petit groupe et vin vivant.",
+    "foundingDate": "1623",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montefrío",
+      "addressRegion": "Granada",
+      "addressCountry": "ES"
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Piscine", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Jacuzzi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Petit-déjeuner", "value": true }
+    ],
+    "availableLanguage": ["fr", "en", "es"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --chaux: #f6f2ea; --sable: #cbbfa8; --olive-fonce: #414c27; --fer: #23251f;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body { font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; color: #fff; background: var(--fer); }
+    .page { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
+    .fond { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .voile { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 15%, rgba(20,22,15,.55) 55%, rgba(20,22,15,.85) 100%); }
+    .contenu { position: relative; width: 100%; max-width: 1120px; margin: 0 auto; padding: 96px 24px clamp(40px, 9vh, 104px); text-shadow: 0 1px 3px rgba(0,0,0,.55); }
+    .langues { position: absolute; top: 20px; right: 24px; display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+    .langues button { font: 600 .8rem/1 var(--sans); letter-spacing: .06em; color: #fff; background: rgba(20,22,15,.35); border: 1px solid rgba(255,255,255,.35); border-radius: 4px; padding: 7px 9px; cursor: pointer; }
+    .langues button[aria-pressed="true"] { background: #fff; color: var(--fer); text-shadow: none; }
+    .langues button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+    .eyebrow { font-size: .85rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #f1dfc0; margin: 0 0 .6em; }
+    h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 9vw, 5.75rem); line-height: 1.05; margin: 0 0 .2em; }
+    .lead { font-size: clamp(1.1rem, 2.2vw, 1.3rem); max-width: 34em; margin: 0 0 1.1em; }
+    .bientot { font-family: var(--serif); font-style: italic; font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin: 0; color: #f1dfc0; }
+    .contact { margin: 1.2em 0 0; font-size: .95rem; }
+    .contact a { color: #fff; }
+    .contact a + a::before { content: "·"; display: inline-block; margin: 0 .6em; text-decoration: none; }
+    /* Avec le script, on n'affiche que la langue choisie ; sans script, toutes restent visibles. */
+    .js [data-l]:not(.actif) { display: none; }
+    .js .version + .version { margin-top: 0; }
+    .version + .version { margin-top: 2.2em; }
+  </style>
+</head>
+<body>
+<main class="page">
+  <img class="fond" src="moulin-960.webp" srcset="moulin-480.webp 480w, moulin-960.webp 960w, moulin-1280.webp 1280w" sizes="100vw" fetchpriority="high"
+       alt="La façade du Molino Lorca sous les branches d'un noyer, portail en fer forgé et cour de gravier" width="1280" height="960">
+  <div class="voile"></div>
+
+  <nav class="langues" aria-label="Langue · Language" hidden></nav>
+
+  <div class="contenu">
+    <p class="eyebrow">Montefrío · Granada · Andalucía</p>
+    <h1>Molino Lorca</h1>
+
+    <div class="version" data-l="fr" lang="fr">
+      <p class="lead">Un authentique moulin de 1623 au cœur de l'Andalousie, à quelques kilomètres de Montefrío. Séjours à deux ou entre amis, retraites en petit groupe et vin vivant.</p>
+      <p class="bientot">Notre site ouvre bientôt.</p>
+    </div>
+    <div class="version" data-l="en" lang="en">
+      <p class="lead">An authentic 1623 mill in the heart of Andalusia, a few kilometres from Montefrío. Stays for two or with friends, small-group retreats and living wine.</p>
+      <p class="bientot">Our website opens soon.</p>
+    </div>
+    <div class="version" data-l="es" lang="es">
+      <p class="lead">Un auténtico molino de 1623 en el corazón de Andalucía, a pocos kilómetros de Montefrío. Estancias en pareja o con amigos, retiros en grupo reducido y vino vivo.</p>
+      <p class="bientot">Nuestra web abre muy pronto.</p>
+    </div>
+    <div class="version" data-l="de" lang="de">
+      <p class="lead">Eine historische Mühle von 1623 im Herzen Andalusiens, wenige Kilometer von Montefrío. Aufenthalte zu zweit oder mit Freunden, Retreats in kleinen Gruppen und lebendiger Wein.</p>
+      <p class="bientot">Unsere Website öffnet bald.</p>
+    </div>
+    <div class="version" data-l="nl" lang="nl">
+      <p class="lead">Een authentieke molen uit 1623 in het hart van Andalusië, op een paar kilometer van Montefrío. Verblijven met z'n tweeën of met vrienden, retreats in kleine groepen en levende wijn.</p>
+      <p class="bientot">Onze website gaat binnenkort open.</p>
+    </div>
+    <div class="version" data-l="pt" lang="pt-PT">
+      <p class="lead">Um autêntico moinho de 1623 no coração da Andaluzia, a poucos quilómetros de Montefrío. Estadias a dois ou entre amigos, retiros em pequenos grupos e vinho vivo.</p>
+      <p class="bientot">O nosso site abre em breve.</p>
+    </div>
+    <div class="version" data-l="da" lang="da">
+      <p class="lead">En autentisk mølle fra 1623 i hjertet af Andalusien, få kilometer fra Montefrío. Ophold for to eller med venner, retreats i små grupper og levende vin.</p>
+      <p class="bientot">Vores hjemmeside åbner snart.</p>
+    </div>
+
+    <!-- Contact. Pour ajouter Instagram : <a href="https://www.instagram.com/COMPTE/" rel="me">Instagram</a> après l'adresse. -->
+    <p class="contact"><a href="mailto:regis@baccaro.com">regis@baccaro.com</a></p>
+  </div>
+</main>
+
+<script>
+  (function () {
+    var LANGS = ["fr", "en", "es", "de", "nl", "pt", "da"];
+    var TITLES = {
+      fr: "Molino Lorca · Moulin de 1623 près de Montefrío, Andalousie",
+      en: "Molino Lorca · A 1623 mill near Montefrío, Andalusia",
+      es: "Molino Lorca · Molino de 1623 cerca de Montefrío, Andalucía",
+      de: "Molino Lorca · Mühle von 1623 bei Montefrío, Andalusien",
+      nl: "Molino Lorca · Molen uit 1623 bij Montefrío, Andalusië",
+      pt: "Molino Lorca · Moinho de 1623 perto de Montefrío, Andaluzia",
+      da: "Molino Lorca · Mølle fra 1623 nær Montefrío, Andalusien"
+    };
+    function norm(code) {
+      code = String(code || "").toLowerCase().slice(0, 2);
+      if (code === "dk") code = "da";
+      return LANGS.indexOf(code) >= 0 ? code : null;
+    }
+    var stored = null;
+    try { stored = localStorage.getItem("lang"); } catch (e) {}
+    var fromUrl = new URLSearchParams(location.search).get("lang");
+    var nav = (navigator.languages || [navigator.language]).map(norm).filter(Boolean)[0];
+    var current = norm(fromUrl) || norm(stored) || nav || "en";
+
+    var bar = document.querySelector(".langues");
+    var buttons = LANGS.map(function (l) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = l.toUpperCase();
+      b.lang = l;
+      b.addEventListener("click", function () { show(l, true); });
+      bar.appendChild(b);
+      return b;
+    });
+
+    function show(l, save) {
+      current = l;
+      document.querySelectorAll("[data-l]").forEach(function (el) {
+        el.classList.toggle("actif", el.getAttribute("data-l") === l);
+      });
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.lang === l)); });
+      document.documentElement.lang = l === "pt" ? "pt-PT" : l;
+      document.title = TITLES[l];
+      if (save) { try { localStorage.setItem("lang", l); } catch (e) {} }
+    }
+
+    document.documentElement.classList.add("js");
+    bar.hidden = false;
+    show(current, false);
+  })();
+</script>
+</body>
+</html>
